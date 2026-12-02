@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:39:30Z",
+  "generated_at": "2026-12-02T18:07:31Z",
   "layout": {
     "geosite": "geosite/<name>.srs",
     "geoip": "geoip/<name>.srs"
@@ -48,10 +48,10 @@
       "discover": {
         "enabled": true,
         "seeds": 7,
-        "raw": 1197,
-        "related_apex": 271,
+        "raw": 545,
+        "related_apex": 70,
         "related_cap": 500,
-        "domain_suffix": 278,
+        "domain_suffix": 77,
         "domain": 0
       },
       "dns_verify": {
@@ -66,17 +66,17 @@
       "kind": "geosite",
       "file": "geosite/ai.srs",
       "url_path": "geosite/ai.srs",
-      "items": 216,
-      "upstream_items": 220,
+      "items": 220,
+      "upstream_items": 224,
       "counts": {
         "domain": 37,
-        "domain_suffix": 178,
+        "domain_suffix": 182,
         "domain_regex": 1
       },
       "discover": {
         "enabled": true,
         "seeds": 17,
-        "raw": 1812,
+        "raw": 1883,
         "related_apex": 1,
         "related_cap": 500,
         "domain_suffix": 18,
@@ -94,16 +94,16 @@
       "kind": "geosite",
       "file": "geosite/meta.srs",
       "url_path": "geosite/meta.srs",
-      "items": 540,
-      "upstream_items": 556,
+      "items": 541,
+      "upstream_items": 557,
       "counts": {
         "domain": 1,
-        "domain_suffix": 539
+        "domain_suffix": 540
       },
       "discover": {
         "enabled": true,
         "seeds": 9,
-        "raw": 2974,
+        "raw": 6240,
         "related_apex": 24,
         "related_cap": 500,
         "domain_suffix": 33,
@@ -121,11 +121,11 @@
       "kind": "geosite",
       "file": "geosite/apple.srs",
       "url_path": "geosite/apple.srs",
-      "items": 936,
-      "upstream_items": 1676,
+      "items": 930,
+      "upstream_items": 1672,
       "counts": {
-        "domain": 38,
-        "domain_suffix": 898
+        "domain": 36,
+        "domain_suffix": 894
       },
       "discover": {
         "enabled": true,
@@ -266,10 +266,10 @@
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 168,
-        "related_apex": 1,
+        "raw": 218,
+        "related_apex": 16,
         "related_cap": 500,
-        "domain_suffix": 6,
+        "domain_suffix": 21,
         "domain": 0
       },
       "dns_verify": {
@@ -318,7 +318,7 @@
       "discover": {
         "enabled": true,
         "seeds": 4,
-        "raw": 27,
+        "raw": 39,
         "related_apex": 0,
         "related_cap": 500,
         "domain_suffix": 4,
@@ -336,11 +336,11 @@
       "kind": "geosite",
       "file": "geosite/geolocation-cn.srs",
       "url_path": "geosite/geolocation-cn.srs",
-      "items": 8902,
-      "upstream_items": 9577,
+      "items": 8973,
+      "upstream_items": 9668,
       "counts": {
         "domain": 537,
-        "domain_suffix": 8357,
+        "domain_suffix": 8428,
         "domain_regex": 8
       },
       "discover": {
