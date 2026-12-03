@@ -1444,9 +1444,9 @@
         ]
       },
       "quarantine": {
-        "kept": 110,
+        "kept": 111,
         "promoted": 0,
-        "dropped": 3,
+        "dropped": 2,
         "pending_review": 25
       },
       "rescan": {
@@ -1455,12 +1455,16 @@
         "dns_dead_moved": [],
         "main_upstream_hit": [
           {
-            "domain": "goog",
+            "domain": "chrome",
             "reason": "格式异常"
           },
           {
-            "domain": "google",
+            "domain": "hangout",
             "reason": "格式异常"
+          },
+          {
+            "domain": "xn--gogl-0nd52e.com",
+            "reason": "双连字符/IDN"
           }
         ]
       }
@@ -1481,10 +1485,10 @@
     "discover": {
       "enabled": true,
       "seeds": 17,
-      "raw": 1883,
-      "related_apex": 1,
+      "raw": 1717,
+      "related_apex": 2,
       "related_cap": 500,
-      "domain_suffix": 18,
+      "domain_suffix": 19,
       "domain": 0
     },
     "dns_verify": {
@@ -1745,7 +1749,7 @@
         ]
       },
       "upstream_new": {
-        "new": 10,
+        "new": 6,
         "suspicious": [
           {
             "apex": "anthropic.team",
@@ -1774,9 +1778,9 @@
         ]
       },
       "quarantine": {
-        "kept": 87,
+        "kept": 88,
         "promoted": 0,
-        "dropped": 1,
+        "dropped": 0,
         "pending_review": 1
       },
       "rescan": {
@@ -1828,32 +1832,32 @@
       "discover": {
         "admit": [],
         "quarantine": [
-          "f1243.net",
+          "doublers.org",
+          "sayursayur.com",
+          "vietnamyo.com",
+          "przestrzenfb.com",
           "sorgu2.com",
-          "yudumay.com",
-          "albayrakyangin.com",
           "digi-worx.com",
           "songsne.com",
-          "przestrzenfb.com",
+          "wpthm.ir",
+          "duhocnhe.com",
           "skamms.com",
           "991e6341910fb.com",
-          "sayursayur.com",
-          "cardsforu.com",
-          "duhocnhe.com",
-          "doublers.org",
-          "akuevi.net",
-          "wpthm.ir",
+          "albayrakyangin.com",
+          "f1243.net",
           "atashkarco.ir",
-          "vietnamyo.com"
+          "cardsforu.com",
+          "yudumay.com",
+          "akuevi.net"
         ],
         "pending_review": [],
         "reject": [
           {
-            "apex": "com----m.com",
+            "apex": "hkg---whatsapp.com",
             "reason": "双连字符/IDN"
           },
           {
-            "apex": "hkg---whatsapp.com",
+            "apex": "com----m.com",
             "reason": "双连字符/IDN"
           }
         ]
@@ -2423,7 +2427,7 @@
         ]
       },
       "upstream_new": {
-        "new": 14,
+        "new": 13,
         "suspicious": [
           {
             "apex": "facebook-covid-19.com",
@@ -2480,9 +2484,9 @@
         ]
       },
       "quarantine": {
-        "kept": 29,
+        "kept": 30,
         "promoted": 0,
-        "dropped": 2,
+        "dropped": 1,
         "pending_review": 0
       },
       "rescan": {
@@ -2497,20 +2501,20 @@
     "tag": "Apple",
     "output": "apple",
     "kind": "geosite",
-    "items": 930,
+    "items": 927,
     "upstream_items": 1672,
     "srs": "dist/apple.srs",
     "counts": {
       "domain": 36,
-      "domain_suffix": 894
+      "domain_suffix": 891
     },
     "discover": {
       "enabled": true,
       "seeds": 5,
-      "raw": 7818,
-      "related_apex": 28,
+      "raw": 7393,
+      "related_apex": 7,
       "related_cap": 500,
-      "domain_suffix": 33,
+      "domain_suffix": 12,
       "domain": 0
     },
     "dns_verify": {
@@ -2523,8 +2527,8 @@
       "domain_before": 251,
       "domain_after": 36,
       "domain_dropped": 215,
-      "suffix_before": 904,
-      "suffix_after": 898,
+      "suffix_before": 900,
+      "suffix_after": 894,
       "suffix_dropped": 6
     },
     "new_suffix_from_discover": 0,
@@ -2534,9 +2538,8 @@
       "discover": {
         "admit": [],
         "quarantine": [
-          "premiumicloud.com",
           "com-assist.eu",
-          "sneakysasquatch.com"
+          "premiumicloud.com"
         ],
         "pending_review": [],
         "reject": [
@@ -4230,7 +4233,7 @@
         ]
       },
       "upstream_new": {
-        "new": 519,
+        "new": 523,
         "suspicious": [
           {
             "apex": "100beatscheap.com",
@@ -4482,6 +4485,10 @@
           },
           {
             "apex": "applenews.tv",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "appleone.blog",
             "reason": "dns_dead"
           },
           {
@@ -4999,6 +5006,10 @@
           {
             "apex": "beatsbydrestorevip.com",
             "reason": "仿冒店铺拼接"
+          },
+          {
+            "apex": "beatsbydrestudio-australia.com",
+            "reason": "dns_dead"
           },
           {
             "apex": "beatsbydretoutlet.com",
@@ -6105,6 +6116,10 @@
             "reason": "仿冒店铺拼接"
           },
           {
+            "apex": "monsterdrebeats-canada.net",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "monsterdrebeats-usa.com",
             "reason": "dns_dead"
           },
@@ -6195,6 +6210,10 @@
           {
             "apex": "prostudiobeatscybersale.com",
             "reason": "仿冒店铺拼接"
+          },
+          {
+            "apex": "pullstring.net",
+            "reason": "dns_dead"
           },
           {
             "apex": "quatrowireless.com",
@@ -6311,42 +6330,20 @@
         ]
       },
       "quarantine": {
-        "kept": 226,
+        "kept": 256,
         "promoted": 0,
-        "dropped": 321,
+        "dropped": 295,
         "pending_review": 0
       },
       "rescan": {
         "sampled": 46,
         "impersonation_hit": [],
         "dns_dead_moved": [
-          "pullstring.net",
-          "monsterdrebeats-canada.net",
-          "beatsbydrestudio-australia.com",
-          "appleone.blog"
+          "musickit.net",
+          "beatsbydreauofficial.com",
+          "itunes-apple.com.akadns.net"
         ],
-        "main_upstream_hit": [
-          {
-            "domain": "applezh.com",
-            "reason": "疑似 typosquat"
-          },
-          {
-            "domain": "beatbydre2013.com",
-            "reason": "仿冒店铺拼接"
-          },
-          {
-            "domain": "xn--fiqs8sxootzz.xn--hxt814e",
-            "reason": "双连字符/IDN"
-          },
-          {
-            "domain": "appleos.tv",
-            "reason": "疑似 typosquat"
-          },
-          {
-            "domain": "ipple.com",
-            "reason": "疑似 typosquat"
-          }
-        ]
+        "main_upstream_hit": []
       }
     }
   },
@@ -6489,12 +6486,12 @@
     "tag": "Microsoft",
     "output": "microsoft",
     "kind": "geosite",
-    "items": 591,
+    "items": 590,
     "upstream_items": 775,
     "srs": "dist/microsoft.srs",
     "counts": {
       "domain": 24,
-      "domain_suffix": 564,
+      "domain_suffix": 563,
       "domain_keyword": 3
     },
     "discover": {
@@ -7916,15 +7913,17 @@
         ]
       },
       "quarantine": {
-        "kept": 140,
+        "kept": 155,
         "promoted": 0,
-        "dropped": 26,
+        "dropped": 11,
         "pending_review": 3
       },
       "rescan": {
         "sampled": 25,
         "impersonation_hit": [],
-        "dns_dead_moved": [],
+        "dns_dead_moved": [
+          "b3itech.cn"
+        ],
         "main_upstream_hit": []
       }
     }
@@ -7969,78 +7968,74 @@
       "discover": {
         "admit": [],
         "quarantine": [
-          "runnerhx.com",
-          "a-best.co",
-          "02e51x.com",
-          "5e1x.com",
-          "006e7x.com",
-          "91e7x.com",
-          "0e1x.com",
-          "65e7t.co",
-          "6r8x.com",
-          "9e4x.com",
-          "flachsat.com",
-          "6e7x.com",
-          "5e0x.com",
-          "2e1x.com",
-          "6e9x.com",
-          "8e6x.com",
-          "86e7x.com",
-          "bugit.co",
-          "7e0x.com",
-          "zgsxhx.com",
-          "4e7x.com",
-          "lobby-x.com",
-          "business-equipment.co",
-          "shopcampsitesport.com",
-          "sqlyxx.com",
-          "x.commerce",
-          "chunsungx.com",
-          "join-x.com",
-          "8d9x.com",
-          "3e1x.com",
-          "6k8x.com",
           "6m8x.com",
-          "cam-box.com",
-          "9e8x.com",
-          "flower-cart.co",
-          "6e6x.com",
-          "santaincevent.com",
-          "serbest.co",
-          "wisit-x.com",
-          "fbsight.com",
+          "hothit.co",
           "6e4x.com",
-          "zuffixx.com",
-          "flipmart.co",
-          "0e9x.com",
-          "antiqcart.co",
-          "7e2x.com",
+          "6k8x.com",
+          "shopcampsitesport.com",
+          "02e51x.com",
           "www-visit-x.com",
-          "9e1x.com",
-          "1e4x.com",
           "8e3x.com",
           "1e1x.com",
-          "tee-shirt.co",
-          "5e5x.com",
+          "x.commerce",
+          "bugit.co",
+          "8e6x.com",
+          "wisit-x.com",
+          "runnerhx.com",
           "bdsmhit.com",
-          "hothit.co",
-          "37e90x.com",
-          "visi-x.com",
+          "campsummittx.com",
+          "4e7x.com",
+          "zgsxhx.com",
+          "86e7x.com",
+          "9e4x.com",
+          "zuffixx.com",
+          "join-x.com",
+          "cam-box.com",
+          "antiqcart.co",
+          "a-best.co",
+          "5e5x.com",
+          "3e1x.com",
+          "6e9x.com",
+          "3e3x.com",
+          "6e6x.com",
+          "6e7x.com",
+          "5e0x.com",
+          "chunsungx.com",
           "testset.com",
+          "1e4x.com",
+          "tee-shirt.co",
+          "37e90x.com",
+          "business-equipment.co",
+          "2e1x.com",
+          "fbsight.com",
+          "flachsat.com",
+          "8d9x.com",
+          "flipmart.co",
+          "91e7x.com",
           "9e6x.com",
           "9e9x.com",
-          "campsummittx.com",
-          "3e3x.com",
-          "amber-dutchtreat.com"
+          "7e0x.com",
+          "9e8x.com",
+          "amber-dutchtreat.com",
+          "flower-cart.co",
+          "sqlyxx.com",
+          "7e2x.com",
+          "9e1x.com",
+          "lobby-x.com",
+          "0e1x.com",
+          "006e7x.com",
+          "5e1x.com",
+          "65e7t.co",
+          "santaincevent.com",
+          "6r8x.com",
+          "0e9x.com",
+          "visi-x.com",
+          "serbest.co"
         ],
         "pending_review": [],
         "reject": [
           {
             "apex": "http---twitter.com",
-            "reason": "双连字符/IDN"
-          },
-          {
-            "apex": "games---x.com",
             "reason": "双连字符/IDN"
           },
           {
@@ -8053,6 +8048,10 @@
           },
           {
             "apex": "digital---x.com",
+            "reason": "双连字符/IDN"
+          },
+          {
+            "apex": "games---x.com",
             "reason": "双连字符/IDN"
           },
           {
@@ -8164,11 +8163,11 @@
         "pending_review": [],
         "reject": [
           {
-            "apex": "www---binance.com",
+            "apex": "www----binance.com",
             "reason": "双连字符/IDN"
           },
           {
-            "apex": "www----binance.com",
+            "apex": "www---binance.com",
             "reason": "双连字符/IDN"
           }
         ]
@@ -8279,10 +8278,10 @@
     "discover": {
       "enabled": true,
       "seeds": 5,
-      "raw": 218,
-      "related_apex": 16,
+      "raw": 163,
+      "related_apex": 1,
       "related_cap": 500,
-      "domain_suffix": 21,
+      "domain_suffix": 6,
       "domain": 0
     },
     "dns_verify": {
@@ -8305,29 +8304,9 @@
       "supplement": {},
       "discover": {
         "admit": [],
-        "quarantine": [
-          "bynbc.com",
-          "zoomex.co",
-          "zomkr.com",
-          "zoomexglobal.com",
-          "ffe390afd658c19dcbf707e0597b846d.de",
-          "fa6155a11bce5eb246352747007ea5fc.com",
-          "zoomex.finance",
-          "hackbounty.io",
-          "zmxglobal.com",
-          "zoomex.com"
-        ],
+        "quarantine": [],
         "pending_review": [],
-        "reject": [
-          {
-            "apex": "byymit.com",
-            "reason": "疑似 typosquat"
-          },
-          {
-            "apex": "bybitx.global",
-            "reason": "疑似 typosquat"
-          }
-        ]
+        "reject": []
       },
       "official_admit": 0,
       "trusted": {
@@ -8532,12 +8511,12 @@
     "tag": "中国大陆域名",
     "output": "geolocation-cn",
     "kind": "geosite",
-    "items": 8973,
-    "upstream_items": 9668,
+    "items": 8978,
+    "upstream_items": 9691,
     "srs": "dist/geolocation-cn.srs",
     "counts": {
       "domain": 537,
-      "domain_suffix": 8428,
+      "domain_suffix": 8433,
       "domain_regex": 8
     },
     "discover": {
@@ -8556,9 +8535,9 @@
       "domain_before": 612,
       "domain_after": 537,
       "domain_dropped": 75,
-      "suffix_before": 8891,
-      "suffix_after": 8428,
-      "suffix_dropped": 463
+      "suffix_before": 8897,
+      "suffix_after": 8435,
+      "suffix_dropped": 462
     },
     "new_suffix_from_discover": 0,
     "verification": {
@@ -9669,6 +9648,7 @@
           "95598pay.com",
           "95ykf.com",
           "962.net",
+          "96225.com",
           "9718.com",
           "97973.com",
           "97ting.com",
@@ -11694,6 +11674,8 @@
           "cyber-bay.cn",
           "cyber-bay.com.cn",
           "cybtc.com",
+          "cyctapp.cn",
+          "cyctapp.com",
           "cydiabc.top",
           "cyol.com",
           "cyol.net",
@@ -11985,6 +11967,7 @@
           "dongchediapp.com",
           "dongdianqiu.com",
           "dongguantoday.com",
+          "dongguantong.com.cn",
           "dongjiao.cc",
           "dongjiaoapp.com",
           "dongqiudi.com",
@@ -12447,6 +12430,7 @@
           "flyme.com",
           "flymeauto.com",
           "fm365.com",
+          "fmetro.net",
           "fn-mart.com",
           "fnjiasu.com",
           "fnnas.com",
@@ -12591,6 +12575,7 @@
           "fymallqa9.com",
           "fzaqjy.com",
           "fzfinancing.com",
+          "fzmtr.com",
           "fzwqq.com",
           "g.163.com",
           "g.click.taobao.com",
@@ -12873,6 +12858,8 @@
           "gztv.com",
           "gzurl.cn",
           "gzwanju.com",
+          "gzyct.com",
+          "gzyctyxgs.cn",
           "gzyowin.com",
           "h-adashx.ut.ele.me",
           "h-adashx.ut.taobao.com",
@@ -13050,6 +13037,7 @@
           "hlzqgs.com",
           "hm.baidu.com",
           "hm.com.cn",
+          "hmhpay.com",
           "hmma.baidu.com",
           "hmxs.cn",
           "hn-cbec.com",
@@ -13308,6 +13296,11 @@
           "hzchengdun.net",
           "hzdtv.tv",
           "hzman.net",
+          "hzmetro.cn",
+          "hzmetro.com",
+          "hzmetro.com.cn",
+          "hzmetro.net",
+          "i-amtr.com",
           "i.snssdk.com",
           "i2oo.cn",
           "i360mall.com",
@@ -14868,7 +14861,9 @@
           "mtime.cn",
           "mtime.com",
           "mting.info",
+          "mtr.bj.cn",
           "mtrace.qq.com",
+          "mtrsz.com.cn",
           "mtyun.com",
           "mucang.cn",
           "mucfc.com",
@@ -15906,6 +15901,7 @@
           "shang360.com",
           "shangc.net",
           "shanghaidisneyresort.com",
+          "shanghaipass.com.cn",
           "shanghairc.com",
           "shanghongbei.com",
           "shangshi360.com",
@@ -16270,6 +16266,7 @@
           "szhk.com",
           "szjlc.cn",
           "szlcsc.com",
+          "szlhtram.com",
           "szmc.net",
           "sznews.com",
           "szpgm.com",
@@ -17571,7 +17568,6 @@
           "xiguashipin.net",
           "xiguavideo.cn",
           "xiguavideo.net",
-          "xihuan",
           "xilu.com",
           "ximalaya.com",
           "xin.xin",
@@ -17620,9 +17616,14 @@
           "xlcx.cn",
           "xmcdn.com",
           "xmcimg.com",
+          "xmecard.com",
+          "xmgdjt.com.cn",
+          "xmgdjt.net",
+          "xmgdjt.net.cn",
           "xmhouse.com",
           "xmoj.tech",
           "xn--7hvy28f.cn",
+          "xn--ces58mzziik1c.com",
           "xn--czrs0t4phtr3a.cn",
           "xn--fiq53l6wcx3kp9bc7joo6apn8a.cn",
           "xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s",
@@ -17700,6 +17701,7 @@
           "yamaxun.cn",
           "yamibo.com",
           "yandex-ad.cn",
+          "yangct.cn",
           "yangkeduo.com",
           "yangshipin.cn",
           "yangtse.com",
@@ -18238,7 +18240,7 @@
         ]
       },
       "upstream_new": {
-        "new": 234,
+        "new": 186,
         "suspicious": [
           {
             "apex": ".alibaba",
@@ -18274,6 +18276,10 @@
           },
           {
             "apex": ".weibo",
+            "reason": "格式异常"
+          },
+          {
+            "apex": ".xihuan",
             "reason": "格式异常"
           },
           {
@@ -18318,6 +18324,10 @@
           },
           {
             "apex": "95ykf.com",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "96225.com",
             "reason": "dns_dead"
           },
           {
@@ -18481,6 +18491,14 @@
             "reason": "dns_dead"
           },
           {
+            "apex": "cyctapp.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "cyctapp.com",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "dbw.cn",
             "reason": "dns_dead"
           },
@@ -18533,6 +18551,10 @@
             "reason": "dns_dead"
           },
           {
+            "apex": "gzyctyxgs.cn",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "haiercash.com",
             "reason": "dns_dead"
           },
@@ -18542,6 +18564,10 @@
           },
           {
             "apex": "hebrb.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "hmhpay.com",
             "reason": "dns_dead"
           },
           {
@@ -18570,6 +18596,22 @@
           },
           {
             "apex": "hypergryph.com.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "hzmetro.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "hzmetro.com.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "hzmetro.net",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "i-amtr.com",
             "reason": "dns_dead"
           },
           {
@@ -18689,6 +18731,10 @@
             "reason": "dns_dead"
           },
           {
+            "apex": "mtr.bj.cn",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "myypark.com",
             "reason": "dns_dead"
           },
@@ -18733,6 +18779,10 @@
             "reason": "dns_dead"
           },
           {
+            "apex": "shanghaipass.com.cn",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "shihuocdn.cn",
             "reason": "dns_dead"
           },
@@ -18745,10 +18795,6 @@
             "reason": "dns_dead"
           },
           {
-            "apex": "skyworthbox.com",
-            "reason": "dns_dead"
-          },
-          {
             "apex": "sqreader.com",
             "reason": "dns_dead"
           },
@@ -18758,6 +18804,10 @@
           },
           {
             "apex": "sursung.com",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "szlhtram.com",
             "reason": "dns_dead"
           },
           {
@@ -18849,7 +18899,27 @@
             "reason": "dns_dead"
           },
           {
+            "apex": "xmgdjt.com.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "xmgdjt.net",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "xmgdjt.net.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "xn--ces58mzziik1c.com",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "xn--fiq53l6wcx3kp9bc7joo6apn8a.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "yangct.cn",
             "reason": "dns_dead"
           },
           {
@@ -18883,15 +18953,18 @@
         ]
       },
       "quarantine": {
-        "kept": 122,
+        "kept": 172,
         "promoted": 0,
-        "dropped": 50,
+        "dropped": 18,
         "pending_review": 0
       },
       "rescan": {
         "sampled": 50,
         "impersonation_hit": [],
-        "dns_dead_moved": [],
+        "dns_dead_moved": [
+          "iuynfg.com",
+          "tcdnlivebak2.com"
+        ],
         "main_upstream_hit": []
       }
     }
@@ -18900,11 +18973,11 @@
     "tag": "中国大陆IP",
     "output": "geoip-cn",
     "kind": "geoip",
-    "items": 10829,
-    "upstream_items": 10829,
+    "items": 11857,
+    "upstream_items": 11857,
     "srs": "dist/geoip-cn.srs",
     "counts": {
-      "ip_cidr": 10829
+      "ip_cidr": 11857
     },
     "discover": {
       "enabled": false

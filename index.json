@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:07:31Z",
+  "generated_at": "2026-12-03T22:04:24Z",
   "layout": {
     "geosite": "geosite/<name>.srs",
     "geoip": "geoip/<name>.srs"
@@ -76,10 +76,10 @@
       "discover": {
         "enabled": true,
         "seeds": 17,
-        "raw": 1883,
-        "related_apex": 1,
+        "raw": 1717,
+        "related_apex": 2,
         "related_cap": 500,
-        "domain_suffix": 18,
+        "domain_suffix": 19,
         "domain": 0
       },
       "dns_verify": {
@@ -121,19 +121,19 @@
       "kind": "geosite",
       "file": "geosite/apple.srs",
       "url_path": "geosite/apple.srs",
-      "items": 930,
+      "items": 927,
       "upstream_items": 1672,
       "counts": {
         "domain": 36,
-        "domain_suffix": 894
+        "domain_suffix": 891
       },
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 7818,
-        "related_apex": 28,
+        "raw": 7393,
+        "related_apex": 7,
         "related_cap": 500,
-        "domain_suffix": 33,
+        "domain_suffix": 12,
         "domain": 0
       },
       "dns_verify": {
@@ -175,11 +175,11 @@
       "kind": "geosite",
       "file": "geosite/microsoft.srs",
       "url_path": "geosite/microsoft.srs",
-      "items": 591,
+      "items": 590,
       "upstream_items": 775,
       "counts": {
         "domain": 24,
-        "domain_suffix": 564,
+        "domain_suffix": 563,
         "domain_keyword": 3
       },
       "discover": {
@@ -266,10 +266,10 @@
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 218,
-        "related_apex": 16,
+        "raw": 163,
+        "related_apex": 1,
         "related_cap": 500,
-        "domain_suffix": 21,
+        "domain_suffix": 6,
         "domain": 0
       },
       "dns_verify": {
@@ -336,11 +336,11 @@
       "kind": "geosite",
       "file": "geosite/geolocation-cn.srs",
       "url_path": "geosite/geolocation-cn.srs",
-      "items": 8973,
-      "upstream_items": 9668,
+      "items": 8978,
+      "upstream_items": 9691,
       "counts": {
         "domain": 537,
-        "domain_suffix": 8428,
+        "domain_suffix": 8433,
         "domain_regex": 8
       },
       "discover": {
@@ -361,10 +361,10 @@
       "kind": "geoip",
       "file": "geoip/cn.srs",
       "url_path": "geoip/cn.srs",
-      "items": 10829,
-      "upstream_items": 10829,
+      "items": 11857,
+      "upstream_items": 11857,
       "counts": {
-        "ip_cidr": 10829
+        "ip_cidr": 11857
       },
       "discover": {
         "enabled": false
