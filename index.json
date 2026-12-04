@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:04:24Z",
+  "generated_at": "2026-12-04T11:31:34Z",
   "layout": {
     "geosite": "geosite/<name>.srs",
     "geoip": "geoip/<name>.srs"
@@ -38,11 +38,11 @@
       "kind": "geosite",
       "file": "geosite/google.srs",
       "url_path": "geosite/google.srs",
-      "items": 863,
+      "items": 861,
       "upstream_items": 1095,
       "counts": {
         "domain": 24,
-        "domain_suffix": 837,
+        "domain_suffix": 835,
         "domain_regex": 2
       },
       "discover": {
@@ -66,20 +66,20 @@
       "kind": "geosite",
       "file": "geosite/ai.srs",
       "url_path": "geosite/ai.srs",
-      "items": 220,
+      "items": 219,
       "upstream_items": 224,
       "counts": {
         "domain": 37,
-        "domain_suffix": 182,
+        "domain_suffix": 181,
         "domain_regex": 1
       },
       "discover": {
         "enabled": true,
         "seeds": 17,
-        "raw": 1717,
-        "related_apex": 2,
+        "raw": 1986,
+        "related_apex": 5,
         "related_cap": 500,
-        "domain_suffix": 19,
+        "domain_suffix": 22,
         "domain": 0
       },
       "dns_verify": {
@@ -121,11 +121,11 @@
       "kind": "geosite",
       "file": "geosite/apple.srs",
       "url_path": "geosite/apple.srs",
-      "items": 927,
+      "items": 923,
       "upstream_items": 1672,
       "counts": {
-        "domain": 36,
-        "domain_suffix": 891
+        "domain": 42,
+        "domain_suffix": 881
       },
       "discover": {
         "enabled": true,
@@ -175,11 +175,11 @@
       "kind": "geosite",
       "file": "geosite/microsoft.srs",
       "url_path": "geosite/microsoft.srs",
-      "items": 590,
+      "items": 588,
       "upstream_items": 775,
       "counts": {
         "domain": 24,
-        "domain_suffix": 563,
+        "domain_suffix": 561,
         "domain_keyword": 3
       },
       "discover": {
@@ -337,7 +337,7 @@
       "file": "geosite/geolocation-cn.srs",
       "url_path": "geosite/geolocation-cn.srs",
       "items": 8978,
-      "upstream_items": 9691,
+      "upstream_items": 9690,
       "counts": {
         "domain": 537,
         "domain_suffix": 8433,
