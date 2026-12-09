@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:06:09Z",
+  "generated_at": "2026-12-09T07:38:56Z",
   "layout": {
     "geosite": "geosite/<name>.srs",
     "geoip": "geoip/<name>.srs"
@@ -38,20 +38,20 @@
       "kind": "geosite",
       "file": "geosite/google.srs",
       "url_path": "geosite/google.srs",
-      "items": 858,
+      "items": 857,
       "upstream_items": 1095,
       "counts": {
         "domain": 28,
-        "domain_suffix": 828,
+        "domain_suffix": 827,
         "domain_regex": 2
       },
       "discover": {
         "enabled": true,
         "seeds": 7,
-        "raw": 1100,
-        "related_apex": 259,
+        "raw": 1101,
+        "related_apex": 262,
         "related_cap": 500,
-        "domain_suffix": 266,
+        "domain_suffix": 269,
         "domain": 0
       },
       "dns_verify": {
@@ -76,10 +76,10 @@
       "discover": {
         "enabled": true,
         "seeds": 17,
-        "raw": 1888,
-        "related_apex": 1,
+        "raw": 1731,
+        "related_apex": 7,
         "related_cap": 500,
-        "domain_suffix": 18,
+        "domain_suffix": 24,
         "domain": 0
       },
       "dns_verify": {
@@ -120,11 +120,11 @@
       "kind": "geosite",
       "file": "geosite/apple.srs",
       "url_path": "geosite/apple.srs",
-      "items": 921,
+      "items": 914,
       "upstream_items": 1672,
       "counts": {
         "domain": 57,
-        "domain_suffix": 864
+        "domain_suffix": 857
       },
       "discover": {
         "enabled": true,
@@ -174,11 +174,11 @@
       "kind": "geosite",
       "file": "geosite/microsoft.srs",
       "url_path": "geosite/microsoft.srs",
-      "items": 578,
+      "items": 572,
       "upstream_items": 775,
       "counts": {
         "domain": 24,
-        "domain_suffix": 551,
+        "domain_suffix": 545,
         "domain_keyword": 3
       },
       "discover": {
@@ -211,10 +211,10 @@
       "discover": {
         "enabled": true,
         "seeds": 4,
-        "raw": 1590,
-        "related_apex": 70,
+        "raw": 793,
+        "related_apex": 20,
         "related_cap": 500,
-        "domain_suffix": 74,
+        "domain_suffix": 24,
         "domain": 0
       },
       "dns_verify": {
