@@ -258,7 +258,12 @@
         "sampled": 8,
         "impersonation_hit": [],
         "dns_dead_moved": [],
-        "main_upstream_hit": []
+        "main_upstream_hit": [
+          {
+            "domain": "youtube",
+            "reason": "格式异常"
+          }
+        ]
       }
     }
   },
@@ -266,21 +271,21 @@
     "tag": "谷歌美国",
     "output": "google",
     "kind": "geosite",
-    "items": 857,
+    "items": 856,
     "upstream_items": 1104,
     "srs": "dist/google.srs",
     "counts": {
       "domain": 29,
-      "domain_suffix": 826,
+      "domain_suffix": 825,
       "domain_regex": 2
     },
     "discover": {
       "enabled": true,
       "seeds": 7,
-      "raw": 576,
-      "related_apex": 80,
+      "raw": 669,
+      "related_apex": 76,
       "related_cap": 500,
-      "domain_suffix": 87,
+      "domain_suffix": 83,
       "domain": 0
     },
     "dns_verify": {
@@ -303,8 +308,12 @@
       "supplement": {},
       "discover": {
         "admit": [],
-        "quarantine": [],
-        "pending_review": [],
+        "quarantine": [
+          "doubleclickusercontent.com"
+        ],
+        "pending_review": [
+          "googleweblight.com"
+        ],
         "reject": []
       },
       "official_admit": 0,
@@ -1518,15 +1527,17 @@
         ]
       },
       "quarantine": {
-        "kept": 121,
+        "kept": 123,
         "promoted": 0,
-        "dropped": 3,
+        "dropped": 2,
         "pending_review": 25
       },
       "rescan": {
         "sampled": 41,
         "impersonation_hit": [],
-        "dns_dead_moved": [],
+        "dns_dead_moved": [
+          "g-tun.com"
+        ],
         "main_upstream_hit": []
       }
     }
@@ -1546,10 +1557,10 @@
     "discover": {
       "enabled": true,
       "seeds": 17,
-      "raw": 1717,
-      "related_apex": 7,
+      "raw": 1722,
+      "related_apex": 6,
       "related_cap": 500,
-      "domain_suffix": 24,
+      "domain_suffix": 23,
       "domain": 0
     },
     "dns_verify": {
@@ -1573,12 +1584,11 @@
       "discover": {
         "admit": [],
         "quarantine": [
-          "comicgems.com",
-          "spacexsi.com",
-          "mouseion.dev",
           "spacex.ai",
+          "spacexsi.com",
+          "comicgems.com",
           "cloudflaressl.com",
-          "predictingthepast.com"
+          "mouseion.dev"
         ],
         "pending_review": [],
         "reject": []
@@ -1882,9 +1892,9 @@
         ]
       },
       "quarantine": {
-        "kept": 92,
+        "kept": 94,
         "promoted": 0,
-        "dropped": 3,
+        "dropped": 1,
         "pending_review": 1
       },
       "rescan": {
@@ -1908,10 +1918,10 @@
     "discover": {
       "enabled": true,
       "seeds": 9,
-      "raw": 2602,
-      "related_apex": 11,
+      "raw": 2972,
+      "related_apex": 24,
       "related_cap": 500,
-      "domain_suffix": 20,
+      "domain_suffix": 33,
       "domain": 0
     },
     "dns_verify": {
@@ -1936,9 +1946,22 @@
         "admit": [],
         "quarantine": [
           "przestrzenfb.com",
+          "atashkarco.ir",
+          "sayursayur.com",
+          "albayrakyangin.com",
+          "sorgu2.com",
+          "wpthm.ir",
+          "akuevi.net",
+          "vietnamyo.com",
+          "991e6341910fb.com",
           "yudumay.com",
-          "songsne.com",
-          "991e6341910fb.com"
+          "f1243.net",
+          "duhocnhe.com",
+          "doublers.org",
+          "cardsforu.com",
+          "skamms.com",
+          "digi-worx.com",
+          "songsne.com"
         ],
         "pending_review": [],
         "reject": [
@@ -2594,9 +2617,9 @@
         ]
       },
       "quarantine": {
-        "kept": 34,
+        "kept": 33,
         "promoted": 0,
-        "dropped": 3,
+        "dropped": 4,
         "pending_review": 0
       },
       "rescan": {
@@ -2611,12 +2634,12 @@
     "tag": "Apple",
     "output": "apple",
     "kind": "geosite",
-    "items": 860,
+    "items": 857,
     "upstream_items": 1674,
     "srs": "dist/apple.srs",
     "counts": {
-      "domain": 55,
-      "domain_suffix": 805
+      "domain": 57,
+      "domain_suffix": 800
     },
     "discover": {
       "enabled": true,
@@ -2637,8 +2660,8 @@
       "domain_before": 252,
       "domain_after": 57,
       "domain_dropped": 195,
-      "suffix_before": 816,
-      "suffix_after": 810,
+      "suffix_before": 811,
+      "suffix_after": 805,
       "suffix_dropped": 6
     },
     "new_suffix_from_discover": 0,
@@ -4335,7 +4358,7 @@
         ]
       },
       "upstream_new": {
-        "new": 607,
+        "new": 612,
         "suspicious": [
           {
             "apex": "100beatscheap.com",
@@ -5210,6 +5233,10 @@
             "reason": "仿冒店铺拼接"
           },
           {
+            "apex": "beatsbydrespeakers.com",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "beatsbydressale.com",
             "reason": "仿冒店铺拼接"
           },
@@ -5239,6 +5266,10 @@
           },
           {
             "apex": "beatsbydrsmonsterinusa.com",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "beatsbymusic.net",
             "reason": "dns_dead"
           },
           {
@@ -6038,6 +6069,10 @@
             "reason": "仿冒店铺拼接"
           },
           {
+            "apex": "drebeatscanada.com",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "drebeatsdeutschland.net",
             "reason": "dns_dead"
           },
@@ -6518,6 +6553,10 @@
             "reason": "dns_dead"
           },
           {
+            "apex": "monsterbydrebeat.com",
+            "reason": "dns_dead"
+          },
+          {
             "apex": "monstercheapbeatss.com",
             "reason": "仿冒店铺拼接"
           },
@@ -6536,6 +6575,10 @@
           {
             "apex": "monstershopcheapbeats.net",
             "reason": "仿冒店铺拼接"
+          },
+          {
+            "apex": "ms4dre.com",
+            "reason": "dns_dead"
           },
           {
             "apex": "musickit.net",
@@ -6768,26 +6811,24 @@
         ]
       },
       "quarantine": {
-        "kept": 318,
+        "kept": 325,
         "promoted": 0,
-        "dropped": 317,
+        "dropped": 315,
         "pending_review": 0
       },
       "rescan": {
-        "sampled": 43,
+        "sampled": 42,
         "impersonation_hit": [],
         "dns_dead_moved": [
-          "dd-cdn.origin-apple.com.akadns.net",
-          "monsterbydrebeat.com",
-          "ms4dre.com",
-          "configuration.apple.com.akadns.net",
-          "beatsbydrespeakers.com",
-          "drebeatscanada.com",
-          "beatsbymusic.net"
+          "appleicloud.cn",
+          "hf-iphone.com",
+          "beatsbydre-club.com",
+          "beatsbydre-us.com",
+          "beatsbydreus.com"
         ],
         "main_upstream_hit": [
           {
-            "domain": "xn--kput3imi374g.xn--hxt814e",
+            "domain": "xn--ohq11k7pl25iyo8a.cn",
             "reason": "双连字符/IDN"
           }
         ]
@@ -6808,7 +6849,7 @@
     "discover": {
       "enabled": true,
       "seeds": 5,
-      "raw": 486,
+      "raw": 531,
       "related_apex": 0,
       "related_cap": 500,
       "domain_suffix": 5,
@@ -6933,12 +6974,12 @@
     "tag": "Microsoft",
     "output": "microsoft",
     "kind": "geosite",
-    "items": 557,
+    "items": 555,
     "upstream_items": 775,
     "srs": "dist/microsoft.srs",
     "counts": {
       "domain": 24,
-      "domain_suffix": 530,
+      "domain_suffix": 528,
       "domain_keyword": 3
     },
     "discover": {
@@ -6961,8 +7002,8 @@
       "domain_before": 121,
       "domain_after": 24,
       "domain_dropped": 97,
-      "suffix_before": 658,
-      "suffix_after": 532,
+      "suffix_before": 657,
+      "suffix_after": 531,
       "suffix_dropped": 126
     },
     "new_suffix_from_discover": 0,
@@ -7903,7 +7944,7 @@
         ]
       },
       "upstream_new": {
-        "new": 147,
+        "new": 148,
         "suspicious": [
           {
             "apex": "21vbc.com",
@@ -8103,6 +8144,10 @@
           },
           {
             "apex": "azureiotsuite.cn",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "azuremresolver.cn",
             "reason": "dns_dead"
           },
           {
@@ -8492,16 +8537,17 @@
         ]
       },
       "quarantine": {
-        "kept": 186,
+        "kept": 169,
         "promoted": 0,
-        "dropped": 13,
+        "dropped": 31,
         "pending_review": 3
       },
       "rescan": {
         "sampled": 23,
         "impersonation_hit": [],
         "dns_dead_moved": [
-          "azuremresolver.cn"
+          "githubpreview.dev",
+          "azure-automation.cn"
         ],
         "main_upstream_hit": []
       }
@@ -8520,10 +8566,10 @@
     "discover": {
       "enabled": true,
       "seeds": 4,
-      "raw": 733,
-      "related_apex": 26,
+      "raw": 1591,
+      "related_apex": 70,
       "related_cap": 500,
-      "domain_suffix": 30,
+      "domain_suffix": 74,
       "domain": 0
     },
     "dns_verify": {
@@ -8547,30 +8593,90 @@
       "discover": {
         "admit": [],
         "quarantine": [
-          "amber-dutchtreat.com",
+          "37e90x.com",
+          "campsummittx.com",
+          "6e9x.com",
+          "join-x.com",
+          "6e4x.com",
+          "wisit-x.com",
+          "9e4x.com",
+          "6m8x.com",
+          "business-equipment.co",
+          "8d9x.com",
+          "3e3x.com",
+          "6e7x.com",
+          "visi-x.com",
           "flower-cart.co",
           "santaincevent.com",
-          "business-equipment.co",
-          "twitterintegration.com",
-          "hothit.co",
-          "antiqcart.co",
-          "testset.com",
+          "006e7x.com",
           "tee-shirt.co",
-          "a-best.co",
-          "serbest.co",
-          "shopcampsitesport.com",
-          "65e7t.co",
-          "bdsmhit.com",
+          "5e0x.com",
+          "6k8x.com",
+          "zgsxhx.com",
+          "5e5x.com",
           "bugit.co",
-          "int-x.ai",
+          "testset.com",
+          "flipmart.co",
+          "serbest.co",
           "fbsight.com",
+          "shopcampsitesport.com",
+          "91e7x.com",
+          "amber-dutchtreat.com",
+          "86e7x.com",
+          "runnerhx.com",
+          "9e8x.com",
+          "sqlyxx.com",
+          "9e9x.com",
+          "8e6x.com",
+          "8e3x.com",
+          "6r8x.com",
+          "65e7t.co",
+          "1e4x.com",
+          "cam-box.com",
+          "5e1x.com",
+          "hothit.co",
+          "0e9x.com",
+          "4e7x.com",
+          "3e1x.com",
+          "zuffixx.com",
+          "9e6x.com",
+          "6e6x.com",
+          "bdsmhit.com",
+          "chunsungx.com",
+          "9e1x.com",
+          "7e2x.com",
           "flachsat.com",
-          "flipmart.co"
+          "0e1x.com",
+          "lobby-x.com",
+          "7e0x.com",
+          "antiqcart.co",
+          "2e1x.com",
+          "a-best.co",
+          "x.commerce",
+          "1e1x.com",
+          "02e51x.com",
+          "www-visit-x.com"
         ],
         "pending_review": [],
         "reject": [
           {
+            "apex": "brand-----x.com",
+            "reason": "双连字符/IDN"
+          },
+          {
+            "apex": "digital---x.com",
+            "reason": "双连字符/IDN"
+          },
+          {
             "apex": "http---twitter.com",
+            "reason": "双连字符/IDN"
+          },
+          {
+            "apex": "games---x.com",
+            "reason": "双连字符/IDN"
+          },
+          {
+            "apex": "x-x-----------------------------------------------------------x.com",
             "reason": "双连字符/IDN"
           },
           {
@@ -8666,8 +8772,8 @@
       "domain_before": 2,
       "domain_after": 2,
       "domain_dropped": 0,
-      "suffix_before": 39,
-      "suffix_after": 39,
+      "suffix_before": 38,
+      "suffix_after": 38,
       "suffix_dropped": 0
     },
     "new_suffix_from_discover": 0,
@@ -8745,8 +8851,12 @@
         ]
       },
       "upstream_new": {
-        "new": 7,
+        "new": 8,
         "suspicious": [
+          {
+            "apex": "binance.cc",
+            "reason": "dns_dead"
+          },
           {
             "apex": "bmwweb.solutions",
             "reason": "dns_dead"
@@ -8778,7 +8888,7 @@
         ]
       },
       "quarantine": {
-        "kept": 8,
+        "kept": 9,
         "promoted": 0,
         "dropped": 2,
         "pending_review": 1
@@ -8786,9 +8896,7 @@
       "rescan": {
         "sampled": 1,
         "impersonation_hit": [],
-        "dns_dead_moved": [
-          "binance.cc"
-        ],
+        "dns_dead_moved": [],
         "main_upstream_hit": []
       }
     }
@@ -8807,10 +8915,10 @@
     "discover": {
       "enabled": true,
       "seeds": 5,
-      "raw": 163,
-      "related_apex": 1,
+      "raw": 223,
+      "related_apex": 16,
       "related_cap": 500,
-      "domain_suffix": 6,
+      "domain_suffix": 21,
       "domain": 0
     },
     "dns_verify": {
@@ -8833,9 +8941,28 @@
       "supplement": {},
       "discover": {
         "admit": [],
-        "quarantine": [],
+        "quarantine": [
+          "zoomex.finance",
+          "bynbc.com",
+          "zoomex.co",
+          "zomkr.com",
+          "fa6155a11bce5eb246352747007ea5fc.com",
+          "zoomex.com",
+          "zoomexglobal.com",
+          "hackbounty.io",
+          "zmxglobal.com"
+        ],
         "pending_review": [],
-        "reject": []
+        "reject": [
+          {
+            "apex": "bybitx.global",
+            "reason": "疑似 typosquat"
+          },
+          {
+            "apex": "byymit.com",
+            "reason": "疑似 typosquat"
+          }
+        ]
       },
       "official_admit": 0,
       "trusted": {
@@ -8889,9 +9016,9 @@
         ]
       },
       "quarantine": {
-        "kept": 18,
+        "kept": 23,
         "promoted": 0,
-        "dropped": 3,
+        "dropped": 0,
         "pending_review": 0
       },
       "rescan": {
@@ -8995,10 +9122,10 @@
     "discover": {
       "enabled": true,
       "seeds": 4,
-      "raw": 27,
-      "related_apex": 0,
+      "raw": 30,
+      "related_apex": 3,
       "related_cap": 500,
-      "domain_suffix": 4,
+      "domain_suffix": 7,
       "domain": 0
     },
     "dns_verify": {
@@ -9021,9 +9148,16 @@
       "supplement": {},
       "discover": {
         "admit": [],
-        "quarantine": [],
+        "quarantine": [
+          "studiotv.net"
+        ],
         "pending_review": [],
-        "reject": []
+        "reject": [
+          {
+            "apex": "gate51.club",
+            "reason": "疑似 typosquat"
+          }
+        ]
       },
       "official_admit": 0,
       "trusted": {
@@ -9045,7 +9179,7 @@
         "suspicious": []
       },
       "quarantine": {
-        "kept": 0,
+        "kept": 1,
         "promoted": 0,
         "dropped": 0,
         "pending_review": 0
@@ -9062,11 +9196,11 @@
     "tag": "中国大陆域名",
     "output": "geolocation-cn",
     "kind": "geosite",
-    "items": 8970,
-    "upstream_items": 9694,
+    "items": 8972,
+    "upstream_items": 9696,
     "srs": "dist/geolocation-cn.srs",
     "counts": {
-      "domain": 537,
+      "domain": 539,
       "domain_suffix": 8425,
       "domain_regex": 8
     },
@@ -9083,11 +9217,11 @@
       "note": "v3.1 起由验证电池替代"
     },
     "collapse": {
-      "domain_before": 612,
-      "domain_after": 537,
+      "domain_before": 614,
+      "domain_after": 539,
       "domain_dropped": 75,
-      "suffix_before": 8894,
-      "suffix_after": 8426,
+      "suffix_before": 8893,
+      "suffix_after": 8425,
       "suffix_dropped": 468
     },
     "new_suffix_from_discover": 0,
@@ -9127,6 +9261,7 @@
           "amp-api-edge-lb-cn.itunes-apple.com.akadns.net",
           "amp-api-edge-lb.itunes-apple.com.akadns.net",
           "amp-api-edge.apps.apple.com",
+          "amp-api-edge.media.apple.com",
           "amp-api-edge.music.apple.com",
           "amp-api-search-edge.apps.apple.com",
           "amp-api-updates.apps.apple.com",
@@ -9606,6 +9741,7 @@
           "s5.mzstatic.com",
           "safebrowsing-cache.google.com",
           "safebrowsing.googleapis.com",
+          "sandbox.itunes.apple.com",
           "sdx.microsoft.com",
           "se-edge.itunes.apple.com",
           "se2.itunes.apple.com",
@@ -18794,7 +18930,7 @@
         ]
       },
       "upstream_new": {
-        "new": 184,
+        "new": 187,
         "suspicious": [
           {
             "apex": ".alibaba",
@@ -18878,6 +19014,10 @@
           },
           {
             "apex": "99danji.com",
+            "reason": "dns_dead"
+          },
+          {
+            "apex": "acfunchina.net",
             "reason": "dns_dead"
           },
           {
@@ -19535,17 +19675,15 @@
         ]
       },
       "quarantine": {
-        "kept": 157,
+        "kept": 161,
         "promoted": 0,
-        "dropped": 41,
+        "dropped": 38,
         "pending_review": 0
       },
       "rescan": {
         "sampled": 50,
         "impersonation_hit": [],
-        "dns_dead_moved": [
-          "acfunchina.net"
-        ],
+        "dns_dead_moved": [],
         "main_upstream_hit": []
       }
     }
