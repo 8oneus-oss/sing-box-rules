@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:06:05Z",
+  "generated_at": "2026-12-20T01:48:15Z",
   "layout": {
     "geosite": "geosite/<name>.srs",
     "geoip": "geoip/<name>.srs"
@@ -38,20 +38,20 @@
       "kind": "geosite",
       "file": "geosite/google.srs",
       "url_path": "geosite/google.srs",
-      "items": 856,
+      "items": 855,
       "upstream_items": 1104,
       "counts": {
         "domain": 29,
-        "domain_suffix": 825,
+        "domain_suffix": 824,
         "domain_regex": 2
       },
       "discover": {
         "enabled": true,
         "seeds": 7,
-        "raw": 669,
-        "related_apex": 76,
+        "raw": 1225,
+        "related_apex": 264,
         "related_cap": 500,
-        "domain_suffix": 83,
+        "domain_suffix": 271,
         "domain": 0
       },
       "dns_verify": {
@@ -66,17 +66,17 @@
       "kind": "geosite",
       "file": "geosite/ai.srs",
       "url_path": "geosite/ai.srs",
-      "items": 233,
-      "upstream_items": 242,
+      "items": 240,
+      "upstream_items": 250,
       "counts": {
         "domain": 45,
-        "domain_suffix": 187,
+        "domain_suffix": 194,
         "domain_regex": 1
       },
       "discover": {
         "enabled": true,
         "seeds": 17,
-        "raw": 1722,
+        "raw": 1849,
         "related_apex": 6,
         "related_cap": 500,
         "domain_suffix": 23,
@@ -102,7 +102,7 @@
       "discover": {
         "enabled": true,
         "seeds": 9,
-        "raw": 2972,
+        "raw": 6238,
         "related_apex": 24,
         "related_cap": 500,
         "domain_suffix": 33,
@@ -120,19 +120,19 @@
       "kind": "geosite",
       "file": "geosite/apple.srs",
       "url_path": "geosite/apple.srs",
-      "items": 857,
+      "items": 851,
       "upstream_items": 1674,
       "counts": {
         "domain": 57,
-        "domain_suffix": 800
+        "domain_suffix": 794
       },
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 18717,
-        "related_apex": 24,
+        "raw": 18288,
+        "related_apex": 3,
         "related_cap": 500,
-        "domain_suffix": 29,
+        "domain_suffix": 8,
         "domain": 0
       },
       "dns_verify": {
@@ -156,7 +156,7 @@
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 531,
+        "raw": 530,
         "related_apex": 0,
         "related_cap": 500,
         "domain_suffix": 5,
@@ -174,11 +174,11 @@
       "kind": "geosite",
       "file": "geosite/microsoft.srs",
       "url_path": "geosite/microsoft.srs",
-      "items": 555,
+      "items": 550,
       "upstream_items": 775,
       "counts": {
         "domain": 24,
-        "domain_suffix": 528,
+        "domain_suffix": 523,
         "domain_keyword": 3
       },
       "discover": {
@@ -238,7 +238,7 @@
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 941,
+        "raw": 939,
         "related_apex": 3,
         "related_cap": 500,
         "domain_suffix": 8,
@@ -265,10 +265,10 @@
       "discover": {
         "enabled": true,
         "seeds": 5,
-        "raw": 223,
-        "related_apex": 16,
+        "raw": 168,
+        "related_apex": 1,
         "related_cap": 500,
-        "domain_suffix": 21,
+        "domain_suffix": 6,
         "domain": 0
       },
       "dns_verify": {
@@ -317,10 +317,10 @@
       "discover": {
         "enabled": true,
         "seeds": 4,
-        "raw": 30,
-        "related_apex": 3,
+        "raw": 39,
+        "related_apex": 0,
         "related_cap": 500,
-        "domain_suffix": 7,
+        "domain_suffix": 4,
         "domain": 0
       },
       "dns_verify": {
@@ -335,11 +335,11 @@
       "kind": "geosite",
       "file": "geosite/geolocation-cn.srs",
       "url_path": "geosite/geolocation-cn.srs",
-      "items": 8972,
-      "upstream_items": 9696,
+      "items": 8973,
+      "upstream_items": 9698,
       "counts": {
-        "domain": 539,
-        "domain_suffix": 8425,
+        "domain": 538,
+        "domain_suffix": 8427,
         "domain_regex": 8
       },
       "discover": {
