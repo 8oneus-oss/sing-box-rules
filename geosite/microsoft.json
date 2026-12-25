@@ -4,10 +4,7 @@
     {
       "domain": [
         "aurora-customization-usw2.lithium.com",
-        "bingsettingssearch.trafficmanager.net",
         "ctldl.windowsupdate.com",
-        "default.exp-tas.com",
-        "dotnetcli.trafficmanager.net",
         "github-api.arkoselabs.com",
         "github-cloud.s3.amazonaws.com",
         "github-production-release-asset-2e65be.s3.amazonaws.com",
@@ -23,9 +20,6 @@
         "statics-marketingsites-eas-ms-com.akamaized.net",
         "statics-marketingsites-eus-ms-com.akamaized.net",
         "statics-marketingsites-wcus-ms-com.akamaized.net",
-        "sundry-star-net-geo.trafficmanager.net",
-        "vscode-sync-insiders.trafficmanager.net",
-        "vscode-sync.trafficmanager.net",
         "vsmarketplacebadge.apphb.com"
       ],
       "domain_suffix": [
@@ -88,7 +82,6 @@
         "azureiotsuite.com",
         "azureplanetscale.info",
         "azureplanetscale.net",
-        "azureprivatedns.cn",
         "azurerms.com",
         "azuresandbox.cn",
         "azureserviceprofiler.com",
@@ -204,7 +197,6 @@
         "hotmail.eu",
         "hotmail.net",
         "hotmail.org",
-        "hummingbird.ms",
         "ie10.com",
         "ie11.com",
         "ie8.co",
@@ -361,7 +353,6 @@
         "msftauth.net",
         "msftauthimages.cn",
         "msftauthimages.net",
-        "msftconnecttest.com",
         "msfteducation.ca",
         "msftidentity.com",
         "msftstatic.com",
@@ -413,14 +404,12 @@
         "officewebapps.cn",
         "omniroot.com",
         "oneclient.sfx.ms",
-        "onedrive",
         "onedrive.co",
         "onedrive.co.uk",
         "onedrive.com",
         "onedrive.eu",
         "onedrive.net",
         "onedrive.org",
-        "onedriveupdater",
         "onenote.com",
         "onenote.net",
         "onmicrosoft.com",
@@ -546,11 +535,6 @@
         "xbx.lv",
         "yammer.com",
         "yammerusercontent.com"
-      ],
-      "domain_keyword": [
-        "1drv",
-        "onedrive",
-        "skydrive"
       ]
     }
   ]
